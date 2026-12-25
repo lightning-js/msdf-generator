@@ -40,7 +40,7 @@
     "chalk": "^6.0.1",
     "fs-extra": "^11.2.0",
     "msdf-bmfont-xml": "^2.8.0",
-    "opentype.js": "2.0.0"
+    "opentype.js": "2.0.2"
   },
   "overrides": {
     "handlebars": "4.7.9"
